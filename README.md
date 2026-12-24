@@ -16,3 +16,34 @@
 ## 来源与说明
 
 基于 [Aurora Noël](https://github.com/LY134774/aurora-noel) 的定制版继续开发，保留原作者 MIT 许可。内嵌的 React、Three.js 等依赖及音乐、字体等资源各自适用原许可。基础场景使用 WebGL，手势控制需要浏览器摄像头权限，部分功能可能请求外部资源。
+
+
+## 效果截图
+
+以下截图均来自当前 `index.html` 的实际浏览器渲染，包含桌面端与手机端：
+
+<table>
+  <tr>
+    <td><img src="screenshots/cover-wide.png" alt="桌面端高清开场封面" width="480"></td>
+    <td><img src="screenshots/tree-wide.png" alt="桌面端银钻圣诞树" width="480"></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/galaxy-forming-wide.png" alt="桌面端银河绽放过程" width="480"></td>
+    <td><img src="screenshots/galaxy-bloom-wide.png" alt="桌面端银河完全绽放" width="480"></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/cover-mobile.png" alt="手机端开场封面" width="240"></td>
+    <td><img src="screenshots/galaxy-bloom-mobile.png" alt="手机端银河完全绽放" width="240"></td>
+  </tr>
+</table>
+
+主题变形预览（沿用同一套主题与粒子变形，截图来自上一版界面）：
+
+<table>
+  <tr>
+    <td><img src="screenshots/theme-pine-planet.png" alt="松金主题星环行星" width="320"></td>
+    <td><img src="screenshots/theme-rose-heart.png" alt="玫瑰主题心跳" width="320"></td>
+    <td><img src="screenshots/theme-ice-snowflake.png" alt="冰蓝主题六角雪花" width="320"></td>
+  </tr>
+</table>
+
